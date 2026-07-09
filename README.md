@@ -18,3 +18,8 @@ El sistema aborda las ineficiencias operativas de la administración manual trad
 * *Núcleo de Reservas y Cancelación:* Proceso guiado paso a paso para la separación de espacios, generación de tickets con código único de confirmación y liberación inmediata de cupos anulados.
 * *Historial y Trazabilidad:* Panel personal de usuario para el seguimiento cronológico de reservas activas, pasadas y canceladas.
 * *Panel Administrativo:* Centro de control exclusivo para la gestión integral (CRUD) de canchas, tarifas y supervisión del estado global del sistema.
+
+## Alumnos:
+Cardalcha Angulo, Miguel Angel
+Muñoz Arrunategui, Luis Jose
+Llacsahuanga Muñoz, Owen

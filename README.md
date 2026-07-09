@@ -20,6 +20,6 @@ El sistema aborda las ineficiencias operativas de la administración manual trad
 * *Panel Administrativo:* Centro de control exclusivo para la gestión integral (CRUD) de canchas, tarifas y supervisión del estado global del sistema.
 
 ## Alumnos:
-Cardalcha Angulo, Miguel Angel
-Muñoz Arrunategui, Luis Jose
+Cardalcha Angulo, Miguel Angel /
+Muñoz Arrunategui, Luis Jose /
 Llacsahuanga Muñoz, Owen
